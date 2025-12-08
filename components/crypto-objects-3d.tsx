@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import type * as THREE from 'three';
+
 
 export const CryptoObjects3D = () => {
     const containerRef = useRef<HTMLDivElement>(null);

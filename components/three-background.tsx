@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import type * as THREE from 'three';
+
 
 export const ThreeBackground = () => {
     const containerRef = useRef<HTMLDivElement>(null);
