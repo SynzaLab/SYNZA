@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# About SYNZA
 
-## Getting Started
+SYNZA is a **ZK AI Network for MEV protection** that combines zero-knowledge proofs with artificial intelligence to provide institutional-grade trading tools while maintaining complete privacy and protection from MEV (Maximal Extractable Value) attacks.
 
-First, run the development server:
+Using advanced cryptographic techniques including **zero-knowledge proofs (ZKPs)** and **homomorphic encryption (HE)**, SYNZA enables traders to execute sophisticated AI-powered trading strategies without exposing their positions or intentions to front-runners and MEV bots.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🎯 Vision
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+To democratize institutional-grade trading tools and MEV protection for everyone, enabling a new era of fair and private trading where retail traders have the same advantages as institutions—without the risk of being exploited.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔐 Key Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **AI Trading Signals** - Get high-probability AI trading signals powered by encrypted models
+- **MEV Protection** - Trade privately without front-running or sandwich attacks
+- **Encrypted Training** - Train AI models on encrypted trading data without exposure
+- **Staking & Nodes** - Run compute nodes and earn rewards for processing encrypted jobs
+- **Private Vaults** - Zero-exposure storage for sensitive trading strategies and data
+- **ZK Proof-of-Training** - Verifiable compute ensuring all AI models are trained correctly
 
-## Learn More
+## 🛠️ Core Technologies
 
-To learn more about Next.js, take a look at the following resources:
+- **Zero-Knowledge Proofs (ZKPs)** - Cryptographic verification without data exposure
+- **Homomorphic Encryption (HE)** - Compute directly on encrypted trading data
+- **Blockchain** - Decentralized infrastructure for trustless trading
+- **AI/ML** - Advanced machine learning for signal generation and pattern recognition
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 💡 The Promise
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Your trading strategies can finally be protected from MEV exploitation.
 
-## Deploy on Vercel
+SYNZA transforms trading from a zero-sum game dominated by MEV bots into a fair marketplace where:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Traders** can execute strategies without being front-run
+- **AI developers** can monetize models without revealing their logic
+- **Node operators** earn rewards for providing secure compute
+- **The ecosystem** benefits from privacy-preserving innovation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔗 Connect
+
+- **Website**: ???
+- **Documentation**: [synza.gitbook.io/synza-docs](https://synza.gitbook.io/synza-docs/)
+- **Twitter/X**: [@SynzaLabs](https://x.com/SynzaLabs)
+- **GitHub**: [@SynzaLab](https://github.com/SynzaLab)
+- **Community**: ???
+
+---
+
+**Built with 💜 by the SYNZA team**
+
+*Empowering traders with privacy-preserving AI and MEV protection*
